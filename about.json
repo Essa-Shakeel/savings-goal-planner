@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Tracks several goals at once, each with a target, amount saved, deadline and priority",
+    "Works out the monthly deposit each goal needs to hit its deadline, with or without interest",
+    "Shares your monthly savings out by priority and shows which goals are on track",
+    "Shows how short each goal is per month, and flags deadlines that have passed",
+    "Saves your goals in your browser and exports the plan to CSV"
+  ],
+  "how": "Months left run from this month to the deadline month. With no interest the monthly deposit is `(target - saved) / months`. With interest it is the payment that grows the amount saved to the target, compounded monthly with month-end deposits. Your monthly savings go to goals in priority order: each gets the lesser of what it needs and what is left. Any gap is shown as short per month.",
+  "topics": ["savings", "budgeting", "goals"]
+}

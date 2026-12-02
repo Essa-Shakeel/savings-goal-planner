@@ -1,0 +1,14 @@
+{
+  "name": "savings-goal-planner",
+  "version": "1.0.0",
+  "description": "Juggle several savings goals and see which deadlines your budget can actually hit.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/savings-goal-planner/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
